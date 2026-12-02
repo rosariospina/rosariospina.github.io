@@ -144,33 +144,6 @@ const GALLERIES = {
       en: 'Speak Route — Account creation and SSO login flow.',
       it: 'Speak Route — Flusso di accesso e registrazione account.'
     }
-  ],
-  print: [
-    {
-      src: 'assets/Sisal Menu/mokup/IMG-20260109-WA0116.jpg',
-      en: 'Sisal Wincity — Trifold Menu Sport mockup showing cover and interior editorial layout.',
-      it: 'Sisal Wincity — Mockup del Menu Sport pieghevole con copertina e impaginazione interna.'
-    },
-    {
-      src: 'assets/Sisal Menu/mokup/IMG-20260109-WA0118.jpg',
-      en: 'Sisal Wincity — Standing 3D trifold presentation highlighting brand consistency across folds.',
-      it: 'Sisal Wincity — Presentazione tridimensionale del pieghevole e continuità di brand sulle ante.'
-    },
-    {
-      src: 'assets/Sisal Menu/menu/1.png',
-      en: 'Sisal Wincity — Print-ready exterior layout (booking panel, spine, and cover).',
-      it: 'Sisal Wincity — Esecutivo di stampa esterno (prenotazione, dorso e copertina).'
-    },
-    {
-      src: 'assets/Sisal Menu/menu/2.png',
-      en: 'Sisal Wincity — Print-ready interior grid organizing Cocktails, Beers, Beverages, and Food.',
-      it: 'Sisal Wincity — Griglia interna di stampa con gerarchia tipografica per Cocktail, Birre, Beverage e Food.'
-    },
-    {
-      src: 'assets/Sisal Menu/foto reali/IMG-20260115-WA0004.jpg',
-      en: 'Sisal Wincity — Printed edition live on tables inside the Sisal Wincity venue.',
-      it: 'Sisal Wincity — Edizione stampata reale sui tavoli della sala Sisal Wincity.'
-    }
   ]
 };
 
@@ -367,14 +340,9 @@ const TRANSLATIONS = {
     'technest.role': 'Front-end development and information architecture (pair project)',
     'technest.ctaLive': 'Visit Live Platform ↗',
 
-    // Side Quests & Print
-    'side.eyebrow': 'Side Quests & Print',
-    'side.heading': 'Editorial craft beyond the screen.',
-    'side.printTag': 'Print & Editorial Layout',
-    'side.printTitle': 'Sisal Wincity — Trifold Menu',
-    'side.printBadge': '5 photos · Zoom',
-    'side.printDesc':
-      'January 2026. Started as a personal exercise on a real brand, the menu was well received and then produced. A compact print exercise focused on typographic hierarchy, disciplined editorial grids, and respectful adaptation of an established hospitality brand into a tactile physical artifact.',
+    // Side Quest
+    'side.eyebrow': 'Side Quest',
+    'side.heading': 'Hands-on work beyond the screen.',
     'side.makerTag': 'Hands-On Hardware Ethos',
     'side.makerTitle': 'Smartphone & PC Hardware Repair',
     'side.makerDesc':
@@ -637,14 +605,9 @@ const TRANSLATIONS = {
     'technest.role': 'Sviluppo front-end e architettura dell\'informazione (progetto in coppia)',
     'technest.ctaLive': 'Visita il Sito Live ↗',
 
-    // Side Quests & Print
-    'side.eyebrow': 'Side Quests & Stampa',
-    'side.heading': 'Sensibilità editoriale anche fuori dallo schermo.',
-    'side.printTag': 'Stampa & Griglie Editoriali',
-    'side.printTitle': 'Sisal Wincity — Menu Pieghevole',
-    'side.printBadge': '5 foto · Ingrandisci',
-    'side.printDesc':
-      'Gennaio 2026. Nato come esercizio personale su un brand reale, il menu è piaciuto ed è stato realizzato. Un esercizio compatto di progettazione grafica stampata: gerarchia tipografica, griglie editoriali rigorose e adattamento coerente di un’identità di brand esistente.',
+    // Side Quest
+    'side.eyebrow': 'Side Quest',
+    'side.heading': 'Lavoro pratico anche fuori dallo schermo.',
     'side.makerTag': 'Mentalità Hardware & Maker',
     'side.makerTitle': 'Riparazione Hardware Smartphone & PC',
     'side.makerDesc':
@@ -788,7 +751,7 @@ function initControls() {
    ========================================================================== */
 
 function markFallback(img) {
-  const container = img.closest('.media-slot, .print-visual');
+  const container = img.closest('.media-slot');
   if (container) {
     container.classList.add('is-fallback');
   }

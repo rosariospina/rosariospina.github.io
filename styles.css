@@ -385,14 +385,14 @@ a {
   will-change: transform;
 }
 
-/* Giant Editorial Serif Backdrop hugging the portrait shoulders */
+/* Giant Editorial Serif Backdrop symmetrically centered around the portrait */
 .hero-backdrop-type {
   position: absolute;
   inset: 0;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
-  justify-content: center;
-  gap: clamp(5rem, 11.5vw, 10.5rem);
+  gap: clamp(14rem, 22vw, 19rem);
   pointer-events: none;
   user-select: none;
   z-index: 1;
@@ -401,17 +401,19 @@ a {
 
 .backdrop-word {
   font-family: var(--font-serif);
-  font-size: clamp(4.8rem, 11.2vw, 10.6rem);
+  font-size: clamp(4.6rem, 10.2vw, 9.8rem);
   line-height: 0.9;
   letter-spacing: -0.03em;
   color: var(--ink);
   opacity: 0.1;
+  justify-self: end;
 }
 
 .backdrop-word-italic {
   font-style: italic;
   color: var(--accent);
   opacity: 0.18;
+  justify-self: start;
 }
 
 /* Center Cutout Portrait — Mask lives on spacious wrapper so drop-shadow never clips into a rectangle */
@@ -1497,102 +1499,31 @@ a {
 }
 
 /* ==========================================================================
-   COMPACT SIDE QUESTS & PRINT SECTION
+   COMPACT SIDE QUEST SECTION (HARDWARE & MAKER PRACTICE)
    ========================================================================== */
 
 .side-quests {
   margin-top: 1.25rem;
-  padding: clamp(2rem, 4vw, 3.25rem);
+  padding: clamp(2rem, 4vw, 3rem);
   border-radius: var(--radius-xl);
   background: var(--surface);
   border: 1px solid var(--border);
 }
 
-.side-quests-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-bottom: 1.65rem;
-  border-bottom: 1px solid var(--border);
-  margin-bottom: 2rem;
+.side-quests-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
 }
 
 .side-quests-title {
-  margin: 0;
+  margin: 0.75rem 0 0;
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
+  font-size: clamp(1.85rem, 2.8vw, 2.45rem);
+  line-height: 1.12;
   color: var(--ink);
-}
-
-.side-quests-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
-  gap: clamp(2rem, 4vw, 3.5rem);
-  align-items: center;
-}
-
-.print-feature {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 1.75rem;
-  align-items: center;
-}
-
-.print-visual {
-  position: relative;
-  aspect-ratio: 4 / 3;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  border: 1px solid var(--border-strong);
-  background: var(--surface-elevated);
-  padding: 0;
-  box-shadow: var(--shadow-soft);
-  transition: transform var(--t-fast) var(--ease-editorial), border-color var(--t-fast) ease;
-}
-
-.print-visual:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-}
-
-.print-visual img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  position: relative;
-  z-index: 2;
-}
-
-.print-visual.is-fallback img,
-.print-visual.is-fallback .print-count-badge {
-  display: none;
-}
-
-.print-visual.is-fallback {
-  cursor: default;
-}
-
-.print-visual.is-fallback:hover {
-  transform: none;
-  border-color: var(--border);
-}
-
-.print-count-badge {
-  position: absolute;
-  right: 0.65rem;
-  bottom: 0.65rem;
-  z-index: 3;
-  padding: 0.3rem 0.72rem;
-  border-radius: var(--radius-pill);
-  background: rgba(18, 24, 33, 0.86);
-  backdrop-filter: blur(8px);
-  color: #FFFFFF;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
 }
 
 .mini-label {
@@ -1605,7 +1536,13 @@ a {
   margin-bottom: 0.45rem;
 }
 
-.print-copy h4,
+.maker-note {
+  padding: 1.65rem 1.85rem;
+  border-radius: var(--radius-md);
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+}
+
 .maker-note h4 {
   margin: 0 0 0.5rem;
   font-family: var(--font-serif);
@@ -1615,19 +1552,11 @@ a {
   color: var(--ink);
 }
 
-.print-copy p,
 .maker-note p {
   margin: 0;
   font-size: 0.95rem;
   line-height: 1.7;
   color: var(--ink-secondary);
-}
-
-.maker-note {
-  padding: 1.65rem 1.85rem;
-  border-radius: var(--radius-md);
-  background: var(--surface-elevated);
-  border: 1px solid var(--border);
 }
 
 /* ==========================================================================
@@ -2108,7 +2037,7 @@ a {
   }
 
   .hero-backdrop-type {
-    gap: clamp(4rem, 10vw, 7.5rem);
+    gap: clamp(12.5rem, 20vw, 15.5rem);
   }
 
   .hero-float-note {
@@ -2204,14 +2133,13 @@ a {
   }
 
   .hero-backdrop-type {
-    justify-content: center;
-    gap: clamp(2.5rem, 9vw, 6rem);
-    align-items: flex-start;
-    padding-top: 2.25rem;
+    gap: clamp(12rem, 24vw, 15rem);
+    align-items: start;
+    padding-top: 3.5rem;
   }
 
   .backdrop-word {
-    font-size: clamp(3.3rem, 13.5vw, 6rem);
+    font-size: clamp(3.3rem, 11.5vw, 5.8rem);
   }
 
   .hero-cutout-wrap {
@@ -2310,24 +2238,39 @@ a {
     line-height: 1.45;
   }
 
+  /* On smartphones, place full name cleanly above portrait so nothing covers the surname */
   .hero-backdrop-type {
-    gap: clamp(1.25rem, 6vw, 2.5rem);
-    padding-top: 1.75rem;
+    position: relative;
+    inset: auto;
+    grid-column: 1 / -1;
+    order: 0;
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.45rem;
+    padding-top: 0;
+    margin-bottom: -0.95rem;
   }
 
   .backdrop-word {
-    font-size: clamp(2.75rem, 13vw, 4.4rem);
+    font-size: clamp(2.85rem, 13vw, 4.35rem);
+    opacity: 0.16;
+    justify-self: auto;
+  }
+
+  .backdrop-word-italic {
+    opacity: 0.28;
   }
 
   .hero-cutout-wrap {
-    min-height: 300px;
-    padding: 24px 28px 0;
+    min-height: 290px;
+    padding: 18px 28px 0;
     margin-inline: -28px;
-    margin-top: -24px;
+    margin-top: 0;
   }
 
   .hero-cutout-img {
-    height: 310px;
+    height: 300px;
   }
 
   .hero-title {
@@ -2515,11 +2458,6 @@ a {
   .ledger-column,
   .contact-card {
     padding: 1.45rem 1.25rem;
-  }
-
-  .print-feature {
-    grid-template-columns: 1fr;
-    gap: 1.15rem;
   }
 
   .maker-note {
