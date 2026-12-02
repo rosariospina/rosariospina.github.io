@@ -6,6 +6,11 @@
   <title>Rosario Spina — UX/UI Designer &amp; Creative Technologist</title>
   <meta name="description" content="Portfolio of Rosario Spina (Rosario Maria Cristian Spina) — UX/UI Designer &amp; Creative Technologist blending visual art, 3D craft, front-end engineering, and Generative UI.">
   <meta name="author" content="Rosario Maria Cristian Spina">
+  <meta property="og:title" content="Rosario Spina — UX/UI Designer &amp; Creative Technologist">
+  <meta property="og:description" content="Product design, Generative UI, 3D craft, and front-end engineering — curated case studies and interactive Figma prototypes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rosariospina.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23121821'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23F7F9FB'%3ERS%3C/text%3E%3Ccircle cx='51' cy='15' r='4.5' fill='%233B5B82'/%3E%3C/svg%3E">
 
   <!-- Restore preferred language before paint -->
   <script>
@@ -48,7 +53,6 @@
       <div class="header-controls">
         <div class="lang-toggle" role="group" aria-label="Language switch">
           <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-          <span class="lang-sep" aria-hidden="true">/</span>
           <button type="button" class="lang-btn" data-lang="it" aria-pressed="false">IT</button>
         </div>
       </div>
@@ -89,7 +93,7 @@
             <span class="float-sub" data-i18n="hero.floatLeftSub">ABACT Graduate · Age 22</span>
           </div>
 
-          <!-- Center Cutout Portrait (free of boxy frames, soft bottom fade) -->
+          <!-- Center Cutout Portrait -->
           <div class="hero-cutout-wrap media-slot" data-hero-depth="6">
             <img
               src="assets/ritratto.png"
@@ -97,9 +101,8 @@
               loading="eager"
               class="hero-cutout-img"
               data-fallback-img
-              onerror="this.parentElement.classList.add('is-fallback');this.dataset.failed='true';"
             >
-            <div class="portrait-fallback cutout-fallback" aria-hidden="true">
+            <div class="portrait-fallback" aria-hidden="true">
               <span class="fallback-monogram">RS</span>
               <span class="fallback-coords">37.5079° N, 15.0830° E</span>
             </div>
@@ -814,16 +817,8 @@
           <div class="side-quests-grid">
             <div class="print-feature">
               <button type="button" class="print-visual gallery-trigger" data-gallery="print" data-index="0" aria-label="Inspect Sisal Wincity trifold print menu gallery">
-                <img src="assets/Sisal Menu/mokup/IMG-20260109-WA0116.jpg" alt="Trifold editorial print menu designed for Sisal Wincity" loading="lazy" data-fallback-img onerror="this.parentElement.classList.add('is-fallback');this.dataset.failed='true';">
+                <img src="assets/Sisal Menu/mokup/IMG-20260109-WA0116.jpg" alt="Trifold editorial print menu designed for Sisal Wincity" loading="lazy" data-fallback-img>
                 <span class="print-count-badge" data-i18n="side.printBadge">5 photos · Zoom</span>
-                <div class="print-fallback" aria-hidden="true">
-                  <div class="trifold-diagram">
-                    <span class="fold-panel"><span>01</span><em>Cover</em></span>
-                    <span class="fold-panel"><span>02</span><em>Grid</em></span>
-                    <span class="fold-panel"><span>03</span><em>Type</em></span>
-                  </div>
-                  <span class="print-fallback-note">Sisal Wincity Print Menu</span>
-                </div>
               </button>
 
               <div class="print-copy">

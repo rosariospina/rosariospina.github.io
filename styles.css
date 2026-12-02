@@ -14,7 +14,6 @@
   --surface: #EAF0F6;
   --surface-soft: #F2F5F9;
   --surface-elevated: #FFFFFF;
-  --surface-tint: #DFE7F0;
 
   /* High-Contrast Slate-Charcoal Inks (WCAG AA+ / AAA) */
   --ink: #121821;
@@ -30,9 +29,8 @@
   --accent-soft: rgba(59, 91, 130, 0.11);
   --accent-ring: rgba(59, 91, 130, 0.3);
 
-  /* Complementary Warm Honey Spark (skin warmth + Abby/Speak Route echo) */
+  /* Complementary Warm Honey Spark */
   --warm: #D99518;
-  --warm-ink: #8A5B00;
   --warm-soft: rgba(217, 149, 24, 0.14);
 
   /* Deep Navy-Obsidian Showcase Stage (Focus OS & Abby) */
@@ -52,7 +50,6 @@
   /* Layout & Generous Soft Radii */
   --container-max: 1380px;
   --gutter: clamp(1.5rem, 3.8vw, 3.5rem);
-  --radius-sm: 12px;
   --radius-md: 20px;
   --radius-lg: 28px;
   --radius-xl: 34px;
@@ -308,10 +305,6 @@ a {
   color: var(--ink);
   background: var(--surface-elevated);
   box-shadow: 0 2px 8px -3px rgba(18, 24, 33, 0.18);
-}
-
-.lang-sep {
-  display: none;
 }
 
 /* ==========================================================================
@@ -1570,7 +1563,8 @@ a {
   z-index: 2;
 }
 
-.print-visual.is-fallback img {
+.print-visual.is-fallback img,
+.print-visual.is-fallback .print-count-badge {
   display: none;
 }
 
@@ -1581,21 +1575,6 @@ a {
 .print-visual.is-fallback:hover {
   transform: none;
   border-color: var(--border);
-}
-
-.print-fallback {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  padding: 1rem;
-  display: none;
-  flex-direction: column;
-  justify-content: space-between;
-  background: var(--surface-elevated);
-}
-
-.print-visual.is-fallback .print-fallback {
-  display: flex;
 }
 
 .print-count-badge {
@@ -1611,52 +1590,6 @@ a {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.03em;
-}
-
-.print-visual.is-fallback .print-count-badge {
-  display: none;
-}
-
-.trifold-diagram {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.45rem;
-  height: 100%;
-  margin-bottom: 0.65rem;
-}
-
-.fold-panel {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 0.55rem 0.5rem;
-  border-radius: 10px;
-  background: var(--surface-soft);
-  border: 1px solid var(--border);
-  text-align: left;
-}
-
-.fold-panel:nth-child(2) {
-  background: var(--accent-soft);
-  border-color: var(--accent-ring);
-}
-
-.fold-panel span {
-  font-size: 0.65rem;
-  font-weight: 700;
-  color: var(--ink-muted);
-}
-
-.fold-panel em {
-  font-family: var(--font-serif);
-  font-size: 0.95rem;
-  color: var(--ink);
-}
-
-.print-fallback-note {
-  font-size: 0.72rem;
-  color: var(--ink-muted);
-  text-align: left;
 }
 
 .mini-label {

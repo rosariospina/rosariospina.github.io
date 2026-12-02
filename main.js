@@ -1,7 +1,7 @@
 /* ==========================================================================
    ROSARIO SPINA — PORTFOLIO INTERACTION ENGINE
-   Centralized Figma Embed Config · EN/IT Instant i18n · Theme Switcher
-   Scroll Reveals · Focus OS Parallax · Editorial Lightbox · Video Drawer
+   Figma Embed Config · EN/IT Instant i18n · Scroll & Pointer Parallax
+   Keynote Teaser Player · Editorial Touch-Swipe Lightbox · Email Copy
    ========================================================================== */
 
 'use strict';
@@ -730,7 +730,7 @@ function initControls() {
    ========================================================================== */
 
 function markFallback(img) {
-  const container = img.closest('.media-slot, .browser-preview-body, .print-visual');
+  const container = img.closest('.media-slot, .print-visual');
   if (container) {
     container.classList.add('is-fallback');
   }
