@@ -362,12 +362,12 @@ const TRANSLATIONS = {
     // Experience & Education
     'exp.heading': 'Experience',
     'exp.acc1Period': 'Sep 2026 – Present',
-    'exp.acc1Role': 'Infra Managed Service Analyst (Apprenticeship)',
+    'exp.acc1Role': 'Infra Managed Service Analyst',
     'exp.acc1Desc': 'Working on Linux/Cloud infrastructure and automation workflows.',
     'exp.acc2Period': 'Mar – Sep 2026',
-    'exp.acc2Role': 'Cloud Team & GenAI Garage Intern',
+    'exp.acc2Role': 'Cloud & GenAI Intern',
     'exp.acc2Desc':
-      'Split between the Cloud Team (AWS infrastructure management across EC2, S3, IAM, and vulnerability patching) and the GenAI Garage (front-end development on the Consip project and generative AI workflow integration).',
+      'Split between Cloud infrastructure (AWS management across EC2, S3, IAM, and vulnerability patching) and Generative AI (front-end development on enterprise projects and generative AI workflow integration).',
     'exp.darwinPeriod': 'Jan – Mar 2024',
     'exp.darwinRole': 'Front-End Developer Intern',
     'exp.darwinDesc':
@@ -627,12 +627,12 @@ const TRANSLATIONS = {
     // Experience & Education
     'exp.heading': 'Esperienze',
     'exp.acc1Period': 'Set 2026 – Oggi',
-    'exp.acc1Role': 'Infra Managed Service Analyst (Apprendistato)',
+    'exp.acc1Role': 'Infra Managed Service Analyst',
     'exp.acc1Desc': 'Opero su infrastrutture Linux/Cloud e flussi di automazione.',
     'exp.acc2Period': 'Mar – Set 2026',
-    'exp.acc2Role': 'Cloud Team & GenAI Garage Intern',
+    'exp.acc2Role': 'Cloud & GenAI Intern',
     'exp.acc2Desc':
-      'Percorso diviso tra Cloud Team (gestione infrastruttura AWS: EC2, S3, IAM, vulnerability patching) e GenAI Garage (sviluppo front-end sul progetto Consip e integrazione di flussi di AI generativa).',
+      'Percorso diviso tra infrastruttura Cloud (gestione AWS su EC2, S3, IAM e vulnerability patching) e Generative AI (sviluppo front-end su progetti enterprise e integrazione di flussi di AI generativa).',
     'exp.darwinPeriod': 'Gen – Mar 2024',
     'exp.darwinRole': 'Front-End Developer Intern',
     'exp.darwinDesc':
