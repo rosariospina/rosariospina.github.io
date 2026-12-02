@@ -185,20 +185,19 @@ const TRANSLATIONS = {
     'nav.contact': 'Contact',
 
     'hero.kickerLeft': 'UX/UI Designer & Creative Technologist',
-    'hero.kickerMid': 'Catania, Italy · Built for Product-Driven Teams',
-    'hero.kickerRight': 'Portfolio Edition · 2026',
+    'hero.kickerMid': 'Catania, Italy',
     'hero.headline':
-      'Designing <em>human-first</em> products where artistic intuition meets <em>engineering rigor</em>.',
+      'I design <em>digital interfaces</em> and build them with <em>front-end code</em>.',
     'hero.lead':
-      'I’m Rosario Spina, a 22-year-old UX/UI Designer & Creative Technologist from Catania. Trained in New Technologies of Art at ABACT, studying Computer Science, and working across AWS Cloud & GenAI at Accenture—I turn complex systems and AI into tactile, shippable interfaces.',
+      'I am Rosario Spina, a UX/UI Designer based in Catania. I design interfaces and interactive prototypes in Figma, work with 3D in Blender, and write front-end code, alongside my work on Linux and Cloud infrastructure at Accenture. I am looking for a junior UX/UI or Product Design role.',
     'hero.ctaWork': 'Explore Selected Work',
     'hero.ctaPhilosophy': 'Design Philosophy',
-    'hero.floatLeftLabel': 'Craft & Focus',
+    'hero.floatLeftLabel': 'Design & Prototyping',
     'hero.floatLeftValue': 'Product UI · Generative UI · 3D',
-    'hero.floatLeftSub': 'ABACT Graduate · Age 22',
-    'hero.floatRightLabel': 'Under the Hood',
-    'hero.floatRightValue': 'Accenture Cloud & GenAI',
-    'hero.floatRightSub': 'CS Student (L-31) · Front-End & Maker',
+    'hero.floatLeftSub': 'B.A. New Technologies of Art (ABACT)',
+    'hero.floatRightLabel': 'Technical Background',
+    'hero.floatRightValue': 'Accenture · Cloud & GenAI',
+    'hero.floatRightSub': 'CS Student (L-31) · Front-End & Hardware',
 
     'index.focus': 'Thesis · Generative UI',
     'index.accura': 'Climate Tech · Dashboard',
@@ -206,10 +205,10 @@ const TRANSLATIONS = {
     'index.speak': 'EdTech · Product UI',
     'index.technest': 'Web Platform · Live',
 
-    'work.eyebrow': '01 — Selected Monographs',
-    'work.heading': 'Crafted systems, <em>tested prototypes</em>, shipped code.',
+    'work.eyebrow': '01 — Selected Projects',
+    'work.heading': 'Interactive prototypes, <em>academic projects</em>, and one live website.',
     'work.desc':
-      'Switch between curated visual case studies, interactive Figma prototypes, live code, and keynote motion to inspect both the design thinking and execution.',
+      'Each project summarizes the problem, my role, and its current state—with interactive Figma prototypes, a keynote teaser video, or a live preview.',
 
     'switcher.visual': 'Visual & Case Study',
     'switcher.figma': 'Interactive Figma Prototype',
@@ -250,15 +249,18 @@ const TRANSLATIONS = {
     'focus.role': 'Solo Author — Concept, UX/UI Architecture, 3D Industrial Design & Motion',
     'focus.context': 'B.A. Experimental Thesis · ABACT (Sep 2026)',
     'focus.format': '16:10 Mobile Display System',
-    'focus.h1': 'Beyond Static App Grids',
+    'focus.h1': 'Problem',
     'focus.p1':
-      'Modern mobile interfaces force users to hunt across folders and apps even for predictable daily intents. Focus OS explores a Generative UI paradigm where the operating system composes ephemeral, context-aware surfaces on the fly—elevating a missed call, a loyalty card at checkout, or camera controls onto a wider 16:10 canvas that breathes.',
-    'focus.h2': 'Tactile Architecture & “Chiedi a Focus”',
+      'Most mobile operating systems rely on static grids of icons and folders. Even for predictable daily actions—calling someone back, opening a loyalty card, or switching camera modes—users have to navigate through several screens.',
+    'focus.h2': 'What I Did',
     'focus.p2':
-      'In Figma, I designed a cohesive UI system anchored by three-state tactile controls (idle, focused, active), an adaptive lockscreen that promotes actionable cards without unlocking, and the ambient “Chiedi a Focus” voice module—signaled by a restrained iridescent ring that never competes with user content.',
-    'focus.h3': '3D Hardware Craft & Local AI Pipeline',
+      'As a solo thesis project, I designed a Generative UI concept for a 16:10 mobile display in Figma: an adaptive lockscreen with contextual cards, three-state tactile controls (idle, focused, active), and the “Chiedi a Focus” voice trigger framed by an iridescent ring. I also modeled the hardware chassis in Blender, directed keynote-style camera movements, and generated visual textures using local AI models.',
+    'focus.h3': 'Current Status',
     'focus.p3':
-      'To test the software as a complete product rather than flat artboards, I modeled the physical device hard-surface geometry in Blender, directed keynote-style camera choreography, and generated bespoke visual textures using locally hosted AI models for complete creative control.',
+      'Completed as my B.A. experimental thesis in New Technologies of Art at ABACT (September 2026). The project consists of static UI screens, 3D hardware renders, and the automated keynote teaser video in the second tab; it is a design concept, not a working operating system or clickable app prototype.',
+    'focus.h4': 'Limits & Open Questions',
+    'focus.p4':
+      'On paper the system holds up: AI Guardrails constrain visual consistency, Edge AI keeps data on the device, and Human in the Loop leaves the final word to the user. Two concrete limits remain. The first is hardware efficiency: running generative models locally on a mobile device, on the move, still comes at a cost in power consumption and performance. The second is trust: even with guardrails, entrusting sensitive data to an agent that can hallucinate is, today, too risky. Focus OS is therefore a concept to explore a direction, not a market-ready solution.',
     'focus.videoToolbar': 'Keynote Concept Film',
     'focus.videoMeta': 'Blender 3D · Camera Choreography · Generative UI',
     'focus.videoEmptyTitle': 'Teaser Video Ready',
@@ -274,14 +276,20 @@ const TRANSLATIONS = {
     'accura.cap1': 'Riassunto AI Aura',
     'accura.cap2': 'Sensor Map Discovery',
     'accura.cap3': 'Saved Stations',
-    'accura.role': 'UX/UI Designer & Brand Identity',
+    'accura.role': 'UX/UI Designer & Brand Identity (startup team, app prototype)',
     'accura.deliverables': 'Mobile Dashboard UI, AI Summary Pattern, Logo & Visual Identity',
-    'accura.h1': 'Making Marine Science Immediately Readable',
+    'accura.h0': 'Context',
+    'accura.p0':
+      'A real project, not my own, born inside a startup organized by PhD students in physics and other disciplines, each with their own role. I took part in developing the app prototype and designed the logo and visual identity. The team placed third at Start Cup Catania 2025.',
+    'accura.h1': 'Problem',
     'accura.p1':
-      'Environmental sensor feeds—wave height, wind vectors, UV index, humidity, and microplastic density (kg/km²)—easily overwhelm everyday swimmers and coastal researchers alike. I structured a mobile-first widget hierarchy that separates instant safety verdicts from deep telemetry at a glance.',
-    'accura.h2': '“Riassunto AI” & Brand Craft',
+      'Data collected by modular marine sensors—wave height, wind speed, UV index, humidity, and microplastic density (kg/km²)—can be hard to read quickly on a phone for swimmers and coastal visitors.',
+    'accura.h2': 'What I Did',
     'accura.p2':
-      'To bridge raw data and human intuition, I designed the “Riassunto AI” sheet framed by a soft iridescent aura—visually distinguishing synthesized AI guidance from raw sensor readings. Alongside the product UI, I shaped Accura’s logo and clean marine visual identity.',
+      'I designed the mobile-first dashboard in Figma, separating an immediate sea-quality status at the top from detailed telemetry widgets below. I also designed the “Riassunto AI” panel with a soft iridescent border to visually separate AI summaries from raw sensor readings, along with Accura’s logo and visual identity.',
+    'accura.h3': 'Current Status',
+    'accura.p3':
+      'Interactive mobile prototype in Figma (available in the tab above) covering the coastal dashboard, AI summary drawer, sensor map, and saved stations.',
 
     // Abby
     'abby.discipline': 'Conversational AI · Interaction Design · Python / GPT-4o',
@@ -297,9 +305,18 @@ const TRANSLATIONS = {
       'Co-Lead Art Direction & IxD · LLM Prompt Engineering & Python Debugging (Team of 7)',
     'abby.research':
       'Desk Research, Student Interviews, Persona (“Gianpiero il Creativo”), Comparative Journey Map',
-    'abby.h1': 'Bridging Research, Inclusive UI & Real AI Engineering',
+    'abby.h0': 'Context',
+    'abby.p0':
+      'A university project for the Interaction Design exam, carried out in a group of 7. The idea of the AI assistant was mine. I contributed to the desk research and the interface design, and I built the assistant and configured it on the Academy\'s knowledge base.',
+    'abby.h1': 'Problem',
     'abby.p1':
-      'Inside a 7-person multidisciplinary team, I co-directed the visual system and interaction flows while personally owning the technical instruction of the ChatGPT-4o model on ABACT’s academic knowledge base plus Python optimization and debugging. Onboarding prioritizes dignity and zero friction: MIUR-AFAM institutional login, gender-inclusive pronoun selection, and a neutral default avatar.',
+      'The website of the Academy of Fine Arts of Catania (ABACT) had navigation and accessibility issues, making it difficult for students to find professor office hours, deadlines, or CFA credit rules hidden across nested PDFs and inconsistent department pages.',
+    'abby.h2': 'What I Did',
+    'abby.p2':
+      'In a 7-person team, I co-led Art Direction and Interaction Design and personally worked on instructing the ChatGPT-4o model on ABACT’s academic knowledge base, plus optimization and debugging in Python. The project included desk research, student interviews, a user persona (“Gianpiero il Creativo”), a comparative journey map, and inclusive onboarding with MIUR-AFAM login, pronoun selection, and a neutral default avatar.',
+    'abby.h3': 'Current Status',
+    'abby.p3':
+      'Academic group project completed as an interactive Figma prototype (available in the tab above), alongside the comparative user journey summarized below.',
     'abby.beforeTag': 'Without Abby',
     'abby.beforeText':
       '“Gianpiero il Creativo” digs through nested PDF notices, broken menus, and conflicting department pages just to verify a professor’s office hours or CFA credits.',
@@ -310,32 +327,44 @@ const TRANSLATIONS = {
     // Speak Route
     'speak.discipline': 'End-to-End Mobile UX/UI · AI Voice Coach · Product Monetization',
     'speak.subtitle':
-      'A goal-oriented English learning app moving past textbook tiers to prepare learners for high-stakes real-world contexts—interviews, executive emails, and meetings.',
+      'A goal-oriented English learning app moving past textbook tiers to prepare learners for real-world contexts—interviews, professional emails, and meetings.',
     'speak.stageMeta': 'Goal-Based Tracks · Live Transcription · AI Coach & PRO Tier',
     'speak.cap0': 'Brand & Entry',
     'speak.cap1': 'Goal Home & PRO',
     'speak.cap2': 'Live & AI Coach Hub',
     'speak.cap3': 'Real-World Scenarios',
-    'speak.role': 'End-to-End UX/UI Designer',
+    'speak.role': 'End-to-end concept and design (solo exam project)',
     'speak.features':
       'Custom Goal Paths, Voice/Text AI Coach, Live Lessons w/ Real-Time Transcription, Gamification, PRO Tier',
-    'speak.h1': 'Context Over Generic Grammar Drills',
+    'speak.h0': 'Context',
+    'speak.p0':
+      'A university exam project, conceived and designed entirely by me, from idea to prototype. It drew interest from someone who wanted to develop it, but we did not reach an agreement.',
+    'speak.h1': 'Problem',
     'speak.p1':
-      'Traditional language apps trap professionals inside repetitive beginner modules. Speak Route reorganizes the entire learning journey around immediate career milestones: mastering job interviews, writing sharp business emails, and navigating small talk in international meetings.',
-    'speak.h2': 'AI Simulations, Live Transcription & Speak Route PRO',
+      'Many English-learning apps follow generic school levels instead of helping adults practice concrete work situations like job interviews, professional emails, and business meetings.',
+    'speak.h2': 'What I Did',
     'speak.p2':
-      'I designed a dual-mode AI Coach (voice and text) for safe role-play rehearsals, paired with live tutor sessions featuring real-time transcription, lightweight progress gamification, and a clearly articulated Speak Route PRO tier built for conversion without dark patterns.',
+      'I designed the full mobile app in Figma: goal-based learning paths, a voice and text AI Coach for practice simulations, live lessons with real-time transcription, lightweight gamification, and the Speak Route PRO tier.',
+    'speak.h3': 'Current Status',
+    'speak.p3':
+      'Interactive mobile prototype in Figma (available in the tab above) covering account entry, goal-based home, learning hub, and real-world scenario catalog.',
 
     // TechNest
     'technest.discipline': 'Information Architecture · Semantic HTML & CSS · Live Deploy',
     'technest.subtitle':
-      'An educational web platform built from scratch to demystify PC hardware architecture and operating systems for curious beginners.',
+      'An educational web platform built from scratch to explain PC hardware architecture and operating systems visually for beginners.',
     'technest.liveLabel': 'Interactive Live Preview',
     'technest.visitShort': 'Open ↗',
-    'technest.h1': 'From Information Architecture to Production Markup',
+    'technest.h1': 'Problem',
     'technest.p1':
-      'Understanding how computers work shouldn’t require wading through dense datasheets. I structured the entire information architecture and coded the front-end in clean, semantic HTML and CSS—translating complex hardware subsystems and OS mechanics into calm, visual learning modules deployed live on GitHub Pages.',
-    'technest.role': 'Information Architecture & Full Front-End Development',
+      'Beginners who want to understand how PC hardware and operating systems work often face dense technical documentation that is hard to approach.',
+    'technest.h2': 'What I Did',
+    'technest.p2':
+      'An exam project carried out in a pair with Alessio Pertoldi, with an equal split (50/50). I mainly handled the front-end development in semantic HTML and CSS.',
+    'technest.h3': 'Current Status',
+    'technest.p3':
+      'Published and live on GitHub Pages—navigable directly in the preview above or via the external link.',
+    'technest.role': 'Front-end development and information architecture (pair project)',
     'technest.ctaLive': 'Visit Live Platform ↗',
 
     // Side Quests & Print
@@ -345,7 +374,7 @@ const TRANSLATIONS = {
     'side.printTitle': 'Sisal Wincity — Trifold Menu',
     'side.printBadge': '5 photos · Zoom',
     'side.printDesc':
-      'A compact print exercise focused on typographic hierarchy, disciplined editorial grids, and respectful adaptation of an established hospitality brand into a tactile physical artifact.',
+      'January 2026. Started as a personal exercise on a real brand, the menu was well received and then produced. A compact print exercise focused on typographic hierarchy, disciplined editorial grids, and respectful adaptation of an established hospitality brand into a tactile physical artifact.',
     'side.makerTag': 'Hands-On Hardware Ethos',
     'side.makerTitle': 'Smartphone & PC Hardware Repair',
     'side.makerDesc':
@@ -355,39 +384,39 @@ const TRANSLATIONS = {
     'about.eyebrow': '02 — Philosophy & Trajectory',
     'about.quote':
       '“The best digital products emerge where <em>artistic sensitivity</em> meets <em>engineering rigor</em>.”',
-    'about.philTitle': 'Designing with an Understanding of What’s Under the Hood',
+    'about.philTitle': 'Working Close to Code and Systems',
     'about.philBody':
-      'I don’t design interfaces merely to look refined in static slides—I build experiences with emotional resonance and immediate utility, turning dense systems and AI models into intuitive, human tools. Knowing how front-end code, Linux/Cloud infrastructure, performance budgets, and physical hardware behave allows me to design concrete solutions that ship fast alongside engineers.',
-    'about.ambitionTag': 'What Drives Me',
+      'I want interfaces to be clear and genuinely useful, not just polished in slides. Writing front-end code, working on Linux and Cloud infrastructure, and repairing hardware in my spare time help me understand technical constraints early and collaborate smoothly with developers.',
+    'about.ambitionTag': 'What I’m Looking For',
     'about.ambitionBody':
-      'I thrive in fiercely product-driven environments obsessed with craft detail, execution velocity, and impact at the scale of millions of users—places where uniting a fine-art visual eye with a technical builder’s mindset turns ambitious ideas into effortless everyday tools.',
+      'I am looking for a junior UX/UI or Product Design role in a team that cares about usability, clear design systems, and close collaboration between design and engineering—where I can keep learning while contributing with both prototypes and code.',
 
     // Experience & Education
     'exp.heading': 'Experience',
-    'exp.acc1Period': 'Present',
+    'exp.acc1Period': 'Sep 2026 – Present',
     'exp.acc1Role': 'Infra Managed Service Analyst (Apprenticeship)',
-    'exp.acc1Desc':
-      'Operating on Linux/Cloud infrastructure and automation workflows, bringing systems reliability thinking into my product engineering mindset.',
-    'exp.acc2Period': '6-Month Track',
+    'exp.acc1Desc': 'Working on Linux/Cloud infrastructure and automation workflows.',
+    'exp.acc2Period': 'Mar – Sep 2026',
     'exp.acc2Role': 'Cloud Team & GenAI Garage Intern',
     'exp.acc2Desc':
       'Split between the Cloud Team (AWS infrastructure management across EC2, S3, IAM, and vulnerability patching) and the GenAI Garage (front-end development on the Consip project and generative AI workflow integration).',
+    'exp.darwinPeriod': 'Jan – Mar 2024',
     'exp.darwinRole': 'Front-End Developer Intern',
     'exp.darwinDesc':
       'Engineered reusable UI components and responsive interfaces in Angular, TypeScript, HTML, and SCSS inside a production front-end workflow.',
 
     'edu.heading': 'Hybrid Education',
-    'edu.pegasoPeriod': 'In Progress',
+    'edu.pegasoPeriod': 'Sep 2026 – Present',
     'edu.pegasoRole': 'B.Sc. in Computer Science for Digital Enterprises (L-31)',
     'edu.pegasoOrg': 'Università Telematica Pegaso · Digital Transformation & Cybersecurity',
     'edu.pegasoDesc':
-      'Deepening computer science fundamentals, software architecture, and cybersecurity to pair creative product design with formal engineering discipline.',
-    'edu.abactPeriod': 'Sep 2026',
+      'Studying computer science fundamentals, software architecture, and cybersecurity to strengthen my technical foundation.',
+    'edu.abactPeriod': 'Oct 2023 – Sep 2026',
     'edu.abactRole': 'B.A. in New Technologies of Art (DAPL08)',
     'edu.abactOrg': 'Accademia di Belle Arti di Catania (ABACT)',
     'edu.abactDesc':
       'Graduated with an experimental thesis on Generative UI (“Focus OS”), spanning interaction design, 3D hard-surface modeling, and visual direction.',
-    'edu.hsPeriod': 'Diploma',
+    'edu.hsPeriod': '2023',
     'edu.hsRole': 'Business Information Systems',
     'edu.hsOrg': 'Sistemi Informativi Aziendali',
     'edu.hsDesc':
@@ -399,22 +428,22 @@ const TRANSLATIONS = {
     'caps.creativeLabel': '02 · 3D & AI Craft',
     'caps.creativeItems':
       'Generative UI Systems · Blender Hard-Surface Modeling · Keynote Camera Choreography · Local AI Visual Pipelines · ChatGPT-4o & Prompt Engineering',
-    'caps.engLabel': '03 · Engineering & Systems',
+    'caps.engLabel': '03 · Engineering & Systems — working knowledge',
     'caps.engItems':
       'HTML5 · CSS / SCSS · JavaScript · TypeScript · Angular · Python · Linux · AWS (EC2, S3, IAM) · Automation · PC & Mobile Hardware',
 
     // Contact & Footer
     'contact.eyebrow': '03 — Get in Touch',
-    'contact.headline': 'Let’s build products people <em>feel</em> and remember.',
+    'contact.headline': 'Looking for a <em>junior UX/UI</em> or Product Design role.',
     'contact.sub':
-      'Open to UX/UI & Product Design roles in ambitious, high-craft teams—always glad to walk through interactive prototypes or discuss product design.',
+      'If you are hiring or would like to walk through any of my prototypes in detail, feel free to reach out by email or LinkedIn.',
     'contact.emailLabel': 'Direct Email',
     'contact.copyHint': 'Copy',
     'contact.copyAction': 'Copy address',
     'contact.copied': 'Copied ✓',
     'contact.liveProjectLabel': 'Live Web Build',
     'footer.location': 'Catania, Sicily',
-    'footer.colophon': 'Hand-crafted in semantic HTML, CSS & Vanilla JavaScript.',
+    'footer.colophon': 'Built with semantic HTML, CSS and vanilla JavaScript.',
     'lightbox.close': 'Close'
   },
 
@@ -425,20 +454,19 @@ const TRANSLATIONS = {
     'nav.contact': 'Contatti',
 
     'hero.kickerLeft': 'UX/UI Designer & Creative Technologist',
-    'hero.kickerMid': 'Catania, Italia · Pensato per team product-driven',
-    'hero.kickerRight': 'Edizione Portfolio · 2026',
+    'hero.kickerMid': 'Catania, Italia',
     'hero.headline':
-      'Progetto interfacce <em>a misura d’uomo</em> dove sensibilità artistica e <em>rigore ingegneristico</em> si incontrano.',
+      'Progetto <em>interfacce digitali</em> e le sviluppo con <em>codice front-end</em>.',
     'hero.lead':
-      'Sono Rosario Spina, UX/UI Designer e Creative Technologist di 22 anni da Catania. Laureato in Nuove Tecnologie dell’Arte all’ABACT, studente di Informatica e operativo in Accenture tra AWS Cloud e GenAI: trasformo sistemi complessi e modelli AI in esperienze tattili e realmente sviluppabili.',
+      'Sono Rosario Spina, UX/UI Designer con base a Catania. Progetto interfacce e prototipi interattivi su Figma, lavoro in 3D su Blender e scrivo codice front-end, affiancando il mio percorso su infrastrutture Linux e Cloud in Accenture. Cerco un ruolo junior in UX/UI o Product Design.',
     'hero.ctaWork': 'Esplora i Progetti',
     'hero.ctaPhilosophy': 'Filosofia di Design',
-    'hero.floatLeftLabel': 'Design & Craft',
+    'hero.floatLeftLabel': 'Design & Prototipazione',
     'hero.floatLeftValue': 'Product UI · Generative UI · 3D',
-    'hero.floatLeftSub': 'Laureato ABACT · 22 anni',
-    'hero.floatRightLabel': 'Sotto il Cofano',
-    'hero.floatRightValue': 'Accenture Cloud & GenAI',
-    'hero.floatRightSub': 'Informatica (L-31) · Front-End & Maker',
+    'hero.floatLeftSub': 'Laurea Nuove Tecnologie dell’Arte (ABACT)',
+    'hero.floatRightLabel': 'Background Tecnico',
+    'hero.floatRightValue': 'Accenture · Cloud & GenAI',
+    'hero.floatRightSub': 'Studente Informatica (L-31) · Front-End & Hardware',
 
     'index.focus': 'Tesi · Generative UI',
     'index.accura': 'Climate Tech · Dashboard',
@@ -446,10 +474,10 @@ const TRANSLATIONS = {
     'index.speak': 'EdTech · Product UI',
     'index.technest': 'Piattaforma Web · Live',
 
-    'work.eyebrow': '01 — Monografie Selezionate',
-    'work.heading': 'Sistemi progettati, <em>prototipi interattivi</em>, codice in produzione.',
+    'work.eyebrow': '01 — Progetti Selezionati',
+    'work.heading': 'Prototipi interattivi, <em>progetti accademici</em> e un sito online.',
     'work.desc':
-      'Alterna tra case study visivi, prototipi Figma interattivi, codice live e video keynote per esplorare sia il processo UX sia la cura esecutiva.',
+      'Ogni progetto riassume il problema, il mio ruolo e lo stato attuale, con prototipi Figma interattivi, un video teaser o un’anteprima live.',
 
     'switcher.visual': 'Visual & Case Study',
     'switcher.figma': 'Prototipo Figma Interattivo',
@@ -491,15 +519,18 @@ const TRANSLATIONS = {
       'Autore unico — Ideazione, Architettura UX/UI, Modellazione 3D & Camera Choreography',
     'focus.context': 'Tesi Sperimentale Triennale · ABACT (Settembre 2026)',
     'focus.format': 'Sistema Display Mobile 16:10',
-    'focus.h1': 'Oltre le Griglie Statiche di App',
+    'focus.h1': 'Problema',
     'focus.p1':
-      'Gli smartphone attuali costringono a navigare cartelle e icone anche per intenzioni quotidiane prevedibili. Focus OS esplora la Generative UI: il sistema compone superfici effimere e contestuali in tempo reale—dalla chiamata persa alla carta fedeltà in cassa fino alla fotocamera—sfruttando il respiro visivo del formato 16:10.',
-    'focus.h2': 'Architettura Tattile e “Chiedi a Focus”',
+      'La maggior parte dei sistemi operativi mobili si basa su griglie statiche di icone e cartelle. Anche per azioni quotidiane prevedibili—richiamare qualcuno, aprire una tessera fedeltà o cambiare modalità fotocamera—bisogna passare attraverso più schermate.',
+    'focus.h2': 'Cosa ho fatto',
     'focus.p2':
-      'Su Figma ho costruito un UI system basato su controlli tattili a tre stati, una lockscreen adattiva che anticipa azioni dirette senza sblocco e il modulo vocale “Chiedi a Focus”, riconoscibile da un anello iridescente misurato che accompagna l’utente senza mai sovrastare i contenuti.',
-    'focus.h3': 'Artigianato 3D e Pipeline AI in Locale',
+      'Come progetto di tesi individuale, ho disegnato su Figma un concept di Generative UI per display 16:10: una lockscreen adattiva con card contestuali, controlli tattili a tre stati (idle, focused, active) e il modulo vocale “Chiedi a Focus” con anello iridescente. Ho inoltre modellato il dispositivo su Blender, curato i movimenti di camera in stile keynote e generato texture visive con modelli AI eseguiti in locale.',
+    'focus.h3': 'Stato attuale',
     'focus.p3':
-      'Per validare il software come prodotto fisico reale e non come semplici artboard, ho modellato il dispositivo in hard-surface su Blender, curato la regia di camera in stile keynote e generato asset visivi tramite modelli AI eseguiti in locale.',
+      'Completato come tesi sperimentale in Nuove Tecnologie dell’Arte all’ABACT (settembre 2026). Il progetto comprende schermate UI statiche, render 3D del dispositivo e il video teaser keynote visibile nel secondo tab; è un concept di design, non un sistema operativo funzionante né un prototipo cliccabile.',
+    'focus.h4': 'Limiti e questioni aperte',
+    'focus.p4':
+      'Sulla carta il sistema regge: le AI Guardrails vincolano la coerenza visiva, l\'Edge AI tiene i dati sul dispositivo e lo Human in the Loop lascia l\'ultima parola all\'utente. Restano però due limiti concreti. Il primo è l\'efficienza hardware: far girare modelli generativi in locale su un dispositivo mobile, in mobilità, ha oggi un costo in termini di consumi e prestazioni. Il secondo è la fiducia: nonostante le guardrails, affidare dati sensibili a un agente che può avere allucinazioni è oggi troppo rischioso. Focus OS è quindi un concept per esplorare una direzione, non una soluzione pronta per il mercato.',
     'focus.videoToolbar': 'Concept Film Keynote',
     'focus.videoMeta': 'Blender 3D · Camera Choreography · Generative UI',
     'focus.videoEmptyTitle': 'Video Teaser Pronto',
@@ -515,14 +546,20 @@ const TRANSLATIONS = {
     'accura.cap1': 'Aura Riassunto AI',
     'accura.cap2': 'Mappa Sensori',
     'accura.cap3': 'Località Preferite',
-    'accura.role': 'UX/UI Designer & Brand Identity',
+    'accura.role': 'UX/UI Designer & Brand Identity (team di startup, prototipo dell\'app)',
     'accura.deliverables': 'Dashboard Mobile UI, Modulo Riassunto AI, Logo & Identità Visiva',
-    'accura.h1': 'Rendere Leggibili Dati Ambientali Complessi',
+    'accura.h0': 'Contesto',
+    'accura.p0':
+      'Progetto reale, non mio, nato dentro una startup organizzata da dottorandi in fisica e altre discipline, ognuno con un proprio ruolo. Ho partecipato allo sviluppo del prototipo dell\'applicazione e ho curato logo e identità visiva. Il team si è classificato terzo a Start Cup Catania 2025.',
+    'accura.h1': 'Problema',
     'accura.p1':
-      'Metriche come altezza delle onde, vento, indice UV, umidità e densità di microplastiche (kg/km²) rischiano di risultare opache per l’utente finale. Ho progettato una dashboard mobile-first su Figma che separa la valutazione immediata della balneabilità dalla telemetria dettagliata in widget chiari e armonici.',
-    'accura.h2': '“Riassunto AI” e Identità di Brand',
+      'I dati rilevati dai sensori marini modulari—altezza delle onde, vento, indice UV, umidità e densità di microplastiche (kg/km²)—risultano difficili da leggere al volo su smartphone per bagnanti e utenti non tecnici.',
+    'accura.h2': 'Cosa ho fatto',
     'accura.p2':
-      'Per tradurre i dati dei sensori in consigli naturali, ho progettato il modulo “Riassunto AI” incorniciato da un’aura iridescente dedicata, distinguendo subito la sintesi AI dalle rilevazioni grezze. Ho inoltre curato il logo e il linguaggio visivo della startup.',
+      'Ho progettato su Figma la dashboard mobile-first, separando in alto la valutazione immediata della balneabilità dai widget di telemetria sottostanti. Ho disegnato il pannello “Riassunto AI” con bordo iridescente per distinguere la sintesi AI dai dati grezzi dei sensori, oltre al logo e all’identità visiva della startup.',
+    'accura.h3': 'Stato attuale',
+    'accura.p3':
+      'Prototipo mobile interattivo su Figma (navigabile nel tab qui sopra) che copre dashboard costiera, pannello Riassunto AI, mappa sensori e località preferite.',
 
     // Abby
     'abby.discipline': 'AI Conversazionale · Interaction Design · Python / GPT-4o',
@@ -538,9 +575,18 @@ const TRANSLATIONS = {
       'Co-lead Art Direction & IxD · Istruzione ChatGPT-4o & Debugging Python (Team di 7 persone)',
     'abby.research':
       'Ricerca Desk, Interviste, User Persona (“Gianpiero il Creativo”), User Journey Map Comparativa',
-    'abby.h1': 'Ricerca UX, Design Inclusivo e Ottimizzazione AI',
+    'abby.h0': 'Contesto',
+    'abby.p0':
+      'Progetto universitario per l\'esame di Interaction Design, svolto in un gruppo di 7 persone. L\'idea dell\'assistente AI è mia. Ho contribuito alla ricerca desk e al design dell\'interfaccia, e mi sono occupato di creare l\'assistente e istruirlo sulla base di conoscenza dell\'Accademia.',
+    'abby.h1': 'Problema',
     'abby.p1':
-      'All’interno di un team di 7 persone ho co-curato Art Direction e Interaction Design, seguendo in prima persona l’addestramento del modello su ChatGPT-4o (knowledge base accademica) e il debugging in Python. L’onboarding mette l’inclusività al centro: accesso istituzionale MIUR-AFAM, scelta del pronome e avatar neutro di default.',
+      'Il sito dell’Accademia di Belle Arti di Catania (ABACT) presentava problemi di navigazione e accessibilità, rendendo complesso trovare orari di ricevimento, scadenze o informazioni sui CFA nascosti tra PDF annidati e pagine di dipartimento incoerenti.',
+    'abby.h2': 'Cosa ho fatto',
+    'abby.p2':
+      'All’interno di un team di 7 persone ho co-curato Art Direction e Interaction Design e ho seguito in prima persona l’istruzione del modello su ChatGPT-4o (knowledge base accademica) e il debugging in Python. Il percorso ha incluso ricerca desk, interviste, la persona “Gianpiero il Creativo”, una User Journey Map comparativa e un onboarding inclusivo con accesso MIUR-AFAM, scelta del pronome e avatar neutro di default.',
+    'abby.h3': 'Stato attuale',
+    'abby.p3':
+      'Progetto accademico di gruppo completato come prototipo interattivo su Figma (navigabile nel tab qui sopra), affiancato dal confronto del percorso utente qui sotto.',
     'abby.beforeTag': 'Senza Abby',
     'abby.beforeText':
       '“Gianpiero il Creativo” naviga tra circolari PDF annidate, menu frammentati e pagine di dipartimento incoerenti solo per trovare un orario di ricevimento o i CFA necessari.',
@@ -557,15 +603,21 @@ const TRANSLATIONS = {
     'speak.cap1': 'Home Obiettivi & PRO',
     'speak.cap2': 'Hub Live & AI Coach',
     'speak.cap3': 'Scenari Reali',
-    'speak.role': 'UX/UI Designer End-to-End',
+    'speak.role': 'Ideazione e progettazione end-to-end (progetto individuale d\'esame)',
     'speak.features':
       'Percorsi Personalizzati, AI Coach Voce/Testo, Lezioni Live con Trascrizione Real-Time, Gamification, Speak Route PRO',
-    'speak.h1': 'Contesti Reali al Posto di Esercizi Scolastici',
+    'speak.h0': 'Contesto',
+    'speak.p0':
+      'Progetto d\'esame universitario, ideato e progettato interamente da me, dall\'idea al prototipo. Ha suscitato l\'interesse di chi voleva svilupparlo, ma non si è arrivati a un accordo.',
+    'speak.h1': 'Problema',
     'speak.p1':
-      'Molte app linguistiche intrappolano chi lavora in moduli ripetitivi e astratti. Speak Route riorganizza il percorso attorno a traguardi concreti: preparare un colloquio in inglese, scrivere email chiare e gestire lo small talk nei meeting internazionali.',
-    'speak.h2': 'Simulazioni AI, Trascrizione Live e Speak Route PRO',
+      'Molte app per imparare l’inglese seguono livelli scolastici generici invece di allenare contesti lavorativi concreti come colloqui di lavoro, email professionali e business meeting.',
+    'speak.h2': 'Cosa ho fatto',
     'speak.p2':
-      'Ho disegnato su Figma un AI Coach vocale e testuale per simulazioni senza imbarazzo, flussi di lezioni live con trascrizione in tempo reale, dinamiche di gamification leggere e la struttura del piano Speak Route PRO.',
+      'Ho progettato l’intera app mobile su Figma: percorsi personalizzati per obiettivo, un AI Coach vocale e testuale per le simulazioni, lezioni live con trascrizione in tempo reale, elementi di gamification e la struttura del piano Speak Route PRO.',
+    'speak.h3': 'Stato attuale',
+    'speak.p3':
+      'Prototipo mobile interattivo su Figma (navigabile nel tab qui sopra) che copre accesso, home per obiettivi, hub di studio e catalogo scenari reali.',
 
     // TechNest
     'technest.discipline': 'Architettura dell’Informazione · HTML & CSS Semantico · Live',
@@ -573,10 +625,16 @@ const TRANSLATIONS = {
       'Piattaforma web educativa creata per spiegare in modo chiaro e visivo il funzionamento dell’hardware PC e dei sistemi operativi ai principianti.',
     'technest.liveLabel': 'Anteprima Live Interattiva',
     'technest.visitShort': 'Apri ↗',
-    'technest.h1': 'Dall’Architettura dell’Informazione al Codice Semantico',
+    'technest.h1': 'Problema',
     'technest.p1':
-      'Capire come funziona un computer non dovrebbe richiedere manuali tecnici inaccessibili. Ho progettato l’intera architettura dell’informazione e scritto il front-end in HTML e CSS semantico, trasformando componenti hardware e sistemi operativi in moduli visivi accessibili, pubblicati live su GitHub Pages.',
-    'technest.role': 'Architettura dell’Informazione & Sviluppo Front-End Completo',
+      'Chi parte da zero per capire come funzionano l’hardware di un PC e i sistemi operativi si trova spesso davanti a documentazione tecnica complessa e poco accessibile.',
+    'technest.h2': 'Cosa ho fatto',
+    'technest.p2':
+      'Progetto d\'esame realizzato in coppia con Alessio Pertoldi, con contributo paritario (50/50). Io mi sono occupato in prevalenza dello sviluppo del front-end in HTML e CSS semantici.',
+    'technest.h3': 'Stato attuale',
+    'technest.p3':
+      'Pubblicato online su GitHub Pages, navigabile direttamente nell’anteprima qui sopra o tramite il link esterno.',
+    'technest.role': 'Sviluppo front-end e architettura dell\'informazione (progetto in coppia)',
     'technest.ctaLive': 'Visita il Sito Live ↗',
 
     // Side Quests & Print
@@ -586,7 +644,7 @@ const TRANSLATIONS = {
     'side.printTitle': 'Sisal Wincity — Menu Pieghevole',
     'side.printBadge': '5 foto · Ingrandisci',
     'side.printDesc':
-      'Un esercizio compatto di progettazione grafica stampata: gerarchia tipografica, griglie editoriali rigorose e adattamento coerente di un’identità di brand esistente.',
+      'Gennaio 2026. Nato come esercizio personale su un brand reale, il menu è piaciuto ed è stato realizzato. Un esercizio compatto di progettazione grafica stampata: gerarchia tipografica, griglie editoriali rigorose e adattamento coerente di un’identità di brand esistente.',
     'side.makerTag': 'Mentalità Hardware & Maker',
     'side.makerTitle': 'Riparazione Hardware Smartphone & PC',
     'side.makerDesc':
@@ -596,39 +654,39 @@ const TRANSLATIONS = {
     'about.eyebrow': '02 — Filosofia & Percorso',
     'about.quote':
       '“I prodotti digitali migliori nascono dall’incontro tra <em>sensibilità artistica</em> e <em>rigore ingegneristico</em>.”',
-    'about.philTitle': 'Progettare Conoscendo Cosa Succede “Sotto il Cofano”',
+    'about.philTitle': 'Lavorare Vicino a Codice e Sistemi',
     'about.philBody':
-      'Non voglio disegnare interfacce solo belle da guardare in una presentazione: progetto esperienze con risonanza emotiva e utilità immediata, trasformando sistemi complessi e modelli AI in strumenti intuitivi e umani. Conoscere codice front-end, cloud, performance e hardware mi permette di proporre soluzioni concrete, veloci e realmente implementabili insieme agli sviluppatori.',
-    'about.ambitionTag': 'Il Contesto che Cerco',
+      'Cerco di progettare interfacce chiare e davvero utili, non solo curate in presentazione. Scrivere codice front-end, lavorare su infrastrutture Linux e Cloud e riparare hardware nel tempo libero mi aiuta a capire subito i vincoli tecnici e a collaborare in modo concreto con gli sviluppatori.',
+    'about.ambitionTag': 'Cosa Cerco',
     'about.ambitionBody':
-      'Do il meglio in contesti fortemente product-driven, ossessionati dalla qualità del dettaglio, dalla velocità di esecuzione e dall’impatto su milioni di utenti—ambienti in cui unire direzione visiva e mentalità tecnica trasforma idee ambiziose in strumenti quotidiani impeccabili.',
+      'Cerco un ruolo junior in UX/UI o Product Design in un team attento all’usabilità, a design system ordinati e al lavoro fianco a fianco tra design e sviluppo—un contesto in cui continuare a imparare contribuendo sia con i prototipi sia con il codice.',
 
     // Experience & Education
     'exp.heading': 'Esperienze',
-    'exp.acc1Period': 'Attuale',
+    'exp.acc1Period': 'Set 2026 – Oggi',
     'exp.acc1Role': 'Infra Managed Service Analyst (Apprendistato)',
-    'exp.acc1Desc':
-      'Opero su infrastrutture Linux/Cloud e flussi di automazione, integrando una solida cultura sistemistica nel mio approccio al prodotto digitale.',
-    'exp.acc2Period': 'Tirocinio 6 Mesi',
+    'exp.acc1Desc': 'Opero su infrastrutture Linux/Cloud e flussi di automazione.',
+    'exp.acc2Period': 'Mar – Set 2026',
     'exp.acc2Role': 'Cloud Team & GenAI Garage Intern',
     'exp.acc2Desc':
       'Percorso diviso tra Cloud Team (gestione infrastruttura AWS: EC2, S3, IAM, vulnerability patching) e GenAI Garage (sviluppo front-end sul progetto Consip e integrazione di flussi di AI generativa).',
+    'exp.darwinPeriod': 'Gen – Mar 2024',
     'exp.darwinRole': 'Front-End Developer Intern',
     'exp.darwinDesc':
       'Sviluppo di componenti riutilizzabili e interfacce responsive in Angular, TypeScript, HTML e SCSS in ambiente produttivo.',
 
     'edu.heading': 'Formazione Ibrida',
-    'edu.pegasoPeriod': 'In Corso',
+    'edu.pegasoPeriod': 'Set 2026 – Oggi',
     'edu.pegasoRole': 'Laurea in Informatica per le Aziende Digitali (L-31)',
     'edu.pegasoOrg': 'Università Telematica Pegaso · Digital Transformation & Cybersecurity',
     'edu.pegasoDesc':
-      'Consolidamento delle basi ingegneristiche, architetture software e cybersecurity a supporto della pratica di product design.',
-    'edu.abactPeriod': 'Set 2026',
+      'Studio basi di informatica, architetture software e cybersecurity per consolidare la mia preparazione tecnica.',
+    'edu.abactPeriod': 'Ott 2023 – Set 2026',
     'edu.abactRole': 'Laurea in Nuove Tecnologie dell’Arte (DAPL08)',
     'edu.abactOrg': 'Accademia di Belle Arti di Catania (ABACT)',
     'edu.abactDesc':
       'Laureato con una tesi sperimentale sulla Generative UI (“Focus OS”), unendo interaction design, modellazione 3D e direzione visiva.',
-    'edu.hsPeriod': 'Diploma',
+    'edu.hsPeriod': '2023',
     'edu.hsRole': 'Sistemi Informativi Aziendali',
     'edu.hsOrg': 'Diploma Superiore Tecnico-Informatico',
     'edu.hsDesc':
@@ -640,22 +698,22 @@ const TRANSLATIONS = {
     'caps.creativeLabel': '02 · 3D & Generative AI',
     'caps.creativeItems':
       'Generative UI · Modellazione Hard-Surface Blender · Camera Choreography · Modelli AI Locali · Istruzione ChatGPT-4o & Prompt Engineering',
-    'caps.engLabel': '03 · Sviluppo & Sistemi',
+    'caps.engLabel': '03 · Sviluppo & Sistemi — conoscenza operativa',
     'caps.engItems':
       'HTML5 · CSS / SCSS · JavaScript · TypeScript · Angular · Python · Linux · AWS (EC2, S3, IAM) · Automazione · Hardware PC & Mobile',
 
     // Contact & Footer
     'contact.eyebrow': '03 — Contatti',
-    'contact.headline': 'Costruiamo prodotti che le persone <em>sentono</em> e ricordano.',
+    'contact.headline': 'Cerco un ruolo <em>junior</em> in UX/UI o Product Design.',
     'contact.sub':
-      'Aperto a opportunità come UX/UI & Product Designer in team ambiziosi e orientati alla qualità—sempre felice di mostrare i prototipi interattivi o confrontarmi sul design di prodotto.',
+      'Se stai cercando una figura junior o vuoi vedere nel dettaglio i miei prototipi, scrivimi via email o su LinkedIn.',
     'contact.emailLabel': 'Email Diretta',
     'contact.copyHint': 'Copia',
     'contact.copyAction': 'Copia indirizzo',
     'contact.copied': 'Copiata ✓',
     'contact.liveProjectLabel': 'Progetto Web Live',
     'footer.location': 'Catania, Sicilia',
-    'footer.colophon': 'Scritto a mano in HTML semantico, CSS e JavaScript puro.',
+    'footer.colophon': 'Realizzato con HTML semantico, CSS e JavaScript vanilla.',
     'lightbox.close': 'Chiudi'
   }
 };
